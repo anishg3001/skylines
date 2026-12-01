@@ -49,6 +49,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 80
+    },
+    {
+      "glb": "la.glb",
+      "answer": "Los Angeles",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

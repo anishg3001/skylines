@@ -77,6 +77,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "lasvegas.glb",
+      "answer": "Las Vegas",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

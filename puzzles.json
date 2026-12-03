@@ -70,6 +70,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "tucson.glb",
+      "answer": "Tucson",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

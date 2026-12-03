@@ -56,6 +56,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "sandiego.glb",
+      "answer": "San Diego",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

@@ -84,6 +84,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "saltlakecity.glb",
+      "answer": "Salt Lake City",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

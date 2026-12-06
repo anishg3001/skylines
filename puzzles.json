@@ -91,6 +91,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "boise.glb",
+      "answer": "Boise",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

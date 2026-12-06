@@ -105,6 +105,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "albuquerque.glb",
+      "answer": "Albuquerque",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

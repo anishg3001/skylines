@@ -147,6 +147,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "minneapolis.glb",
+      "answer": "Minneapolis",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

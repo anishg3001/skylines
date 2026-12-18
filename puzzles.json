@@ -161,6 +161,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "chicago.glb",
+      "answer": "Chicago",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

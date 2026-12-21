@@ -175,6 +175,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "stlouis.glb",
+      "answer": "St. Louis",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

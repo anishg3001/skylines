@@ -308,6 +308,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "washington_dc.glb",
+      "answer": "Washington",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 285
     }
   ]
 }

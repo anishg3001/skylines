@@ -294,6 +294,7 @@
       "country": "United States",
       "continent": "North America",
       "heading": 200
-    }
+    },
+    {"glb": "winston_salem.glb", "answer": "Winston-Salem", "country": "United States", "continent": "North America", "heading": 60}
   ]
 }

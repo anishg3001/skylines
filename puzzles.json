@@ -238,6 +238,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "columbus.glb",
+      "answer": "Columbus",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

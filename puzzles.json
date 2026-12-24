@@ -252,6 +252,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 160
+    },
+    {
+      "glb": "miami.glb",
+      "answer": "Miami",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
     }
   ]
 }

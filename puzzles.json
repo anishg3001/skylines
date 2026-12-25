@@ -17,7 +17,7 @@
     },
     {
       "glb": "nyc_downtown.glb",
-      "answer": "New York City",
+      "answer": "NYC - Financial",
       "country": "United States",
       "continent": "North America",
       "heading": 120
@@ -333,6 +333,13 @@
     {
       "glb": "pittsburgh.glb",
       "answer": "Pittsburgh",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 60
+    },
+    {
+      "glb": "nyc_midtown.glb",
+      "answer": "NYC - Manhattan",
       "country": "United States",
       "continent": "North America",
       "heading": 60

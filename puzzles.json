@@ -343,6 +343,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 60
+    },
+    {
+      "glb": "jersey_city.glb",
+      "answer": "Jersey City",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 90
     }
   ]
 }

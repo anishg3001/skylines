@@ -350,6 +350,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 90
+    },
+    {
+      "glb": "newark.glb",
+      "answer": "Newark",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 200
     }
   ]
 }

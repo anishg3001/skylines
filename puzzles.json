@@ -371,6 +371,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 200
+    },
+    {
+      "glb": "providence.glb",
+      "answer": "Providence",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 200
     }
   ]
 }

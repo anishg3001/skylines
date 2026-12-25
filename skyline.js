@@ -161,6 +161,8 @@ const puzzle = schedule.puzzles[n % schedule.puzzles.length];
 const answer = findCity(cities, puzzle.answer, puzzle.country);
 if (!answer) throw new Error(`Answer "${puzzle.answer}, ${puzzle.country}" is not in cities.json`);
 const heading = puzzle.heading ?? 200;
+// saved games can hold a name that has since changed, so also check each city's old names
+const cityById = (id) => cities.find((x) => x.id === id || x.formerly?.includes(id));
 $('number').textContent = `#${n + 1}`;
 
 if (params.has('reset')) { localStorage.removeItem(`skyline:game:${n}`); }
@@ -184,7 +186,7 @@ function renderGuesses() {
     const li = document.createElement('li');
     const id = game.guesses[i];
     if (id) {
-      const c = cities.find((x) => x.id === id);
+      const c = cityById(id);
       const km = c === answer ? 0 : distanceKm(c, answer);
       li.className = km === 0 ? 'right' : 'wrong';
       li.innerHTML = km === 0
@@ -208,7 +210,7 @@ function renderGuesses() {
 
 function shareText() {
   const squares = game.guesses.map((id) => {
-    const c = cities.find((x) => x.id === id);
+    const c = cityById(id);
     return distanceSquare(c === answer ? 0 : distanceKm(c, answer));
   });
   const score = game.won ? game.guesses.length : 'X';

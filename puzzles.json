@@ -357,6 +357,13 @@
       "country": "United States",
       "continent": "North America",
       "heading": 200
+    },
+    {
+      "glb": "buffalo.glb",
+      "answer": "Buffalo",
+      "country": "United States",
+      "continent": "North America",
+      "heading": 200
     }
   ]
 }
